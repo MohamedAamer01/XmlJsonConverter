@@ -7,7 +7,8 @@
 2. Compiler le dossier `src`  
 3. Lancer les fichiers principaux pour tester :  
    - XML → JSON : `XMLtoJsON.java`  
-   - JSON → JSON : `JSONtoXml.java` (exemple)  
+   - JSON → JSON : `JSONtoXml.java` (exemple)
+   - `MainApp.java`--> Pour lancer l'application avec une interface  JAVAFX 
 
 ---
 
@@ -15,7 +16,7 @@
 
 Vous pouvez visionner la vidéo de démonstration ici :  
 [Voir la vidéo sur Google Drive]
-(https://drive.google.com/file/d/1QdeMzfYw43_jjT1XXUzG62zscymahpWV/view?usp=drive_link)
+(https://drive.google.com/file/d/1QdeMzfYw43_jjT1XXUzG62zscymahpWV/view?usp=sharing)
 
 ---
 
